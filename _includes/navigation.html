@@ -1,0 +1,23 @@
+<nav id="primary-nav" class="site-nav" itemscope itemtype="http://schema.org/SiteNavigationElement" aria-label="Main navigation">
+  <ul id="menu-main-navigation" class="menu main-navigation">
+    {% for nav_item in site.data.theme.navigation_items %}
+      <li class="menu-item{% if nav_item.children %} has-children{% endif %}">
+        <a href="{{ nav_item.url | relative_url }}">
+          {{ nav_item.title }}
+        </a>
+
+        {% if nav_item.children %}
+          <ul class="submenu">
+            {% for child in nav_item.children %}
+              <li class="menu-item">
+                <a href="{{ child.url | relative_url }}">
+                  {{ child.title }}
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

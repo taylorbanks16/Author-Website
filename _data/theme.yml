@@ -1,0 +1,23 @@
+# navigation_pages:
+#   - index.md
+#   - books.md
+#   - blog.md
+#   - contact.md
+
+
+skin: night
+
+navigation_items:
+  - title: "About the Author"
+    url: "/"
+  - title: "Books"
+    url: "#"
+    children:
+      - title: "Billions to Burn"
+        url: "/billions-to-burn/"
+      - title: "Stoneheart"
+        url: "/stoneheart/"
+  - title: "Blog"
+    url: "/blog/"
+  - title: "Contact"
+    url: "/contact/"

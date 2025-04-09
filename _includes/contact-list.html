@@ -1,0 +1,37 @@
+<ul class="menu main-navigation social-links">
+  {% if site.tiktok %}
+    <li class="menu-item">
+      <a href="{{ site.tiktok }}" target="_blank">
+        <span class="icon icon-tiktok">{% include icons/icon-tiktok.svg %}</span>
+        <span class="label">TikTok</span>
+      </a>
+    </li>
+  {% endif %}
+
+  {% if site.instagram %}
+    <li class="menu-item">
+      <a href="{{ site.instagram }}" target="_blank">
+        <span class="icon icon-instagram">{% include icons/icon-instagram.svg %}</span>
+        <span class="label">Instagram</span>
+      </a>
+    </li>
+  {% endif %}
+
+  {% if site.amazon %}
+  <li class="menu-item">
+    <a href="{{ site.amazon }}" target="_blank">
+      <span class="icon icon-amazon">{% include icons/icon-amazon.svg %}</span>
+      <span class="label">Amazon</span>
+    </a>
+  </li>
+{% endif %}
+
+  {% if site.goodreads %}
+    <li class="menu-item">
+      <a href="{{ site.goodreads }}" target="_blank">
+        <span class="icon icon-goodreads">{% include icons/icon-goodreads.svg %}</span>
+        <span class="label">Goodreads</span>
+      </a>
+    </li>
+  {% endif %}
+</ul>

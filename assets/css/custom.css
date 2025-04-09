@@ -1,0 +1,62 @@
+.submenu {
+  display: none;
+  margin-left: 1rem;
+}
+.menu-item.has-children.open > .submenu {
+  display: block;
+}
+
+
+.entry-sidebar {
+  float: none !important;
+  width: auto !important; /* so it doesn't become a narrow column */
+}
+.author-picture {
+  float: none !important; /* if the theme floats the <img> too */
+  display: block;
+  margin: 1rem auto;      /* optional to center it */
+}
+
+.float-right {
+  float: right;
+  margin-left: 1rem;
+  margin-bottom: 1rem;
+  max-width: 300px;  /* or whatever width suits your layout */
+}
+
+form {
+  max-width: 400px; /* limit form width */
+}
+form p {
+  margin-bottom: 1rem;
+}
+label {
+  font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+button[type="submit"] {
+  background: #333;
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  cursor: pointer;
+}
+button[type="submit"]:hover {
+  background: #444;
+}
+
+
+.social-links .menu-item a {
+  font-size: 1rem; /* or whatever you prefer */
+}
+/* If the SVG icons themselves are huge, you can tweak them too */
+.social-links .menu-item .icon svg {
+  width: 1.25em;
+  height: auto;
+}
