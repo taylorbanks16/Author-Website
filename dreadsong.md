@@ -28,10 +28,14 @@ Neither is prepared for what it will show them.
 
 DREADSONG takes the gritty elements of streetlife in Brandon Sanderson’s <i>Mistborn</i> and combines them with the rigorous worldbuilding and literary exploration of racism in N.K. Jemisin’s <i>The Fifth Season</i>.
 
-## Read Dreadsong BEFORE Publication!
+## Read A Preview!
+Want to read some before you commit? [Read the first two chapters here!](https://docs.google.com/document/d/1yprsX-lTyHSg4FNwKASzuUfV2fXCUrwfIKgVcBfEM58/edit?usp=sharing)
+
+## Read the Full Novel BEFORE Publication!
 Interested in reading DREADSONG before it comes out? Fill out the short form below to request an advance digital copy (ARC). By requesting an ARC, you'll receive a free advance copy. Honest reviews are appreciated, but never required. 
 
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe3FOLoYAqa-K1PyyhhR4WHSPYmL1x6y93n7a75Kr3YxxpJTw/viewform?embedded=true" width="640" height="1062" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
 
 ## [Preorder Here](https://www.amazon.com/dp/B0HP84Y897)
 
