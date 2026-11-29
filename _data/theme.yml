@@ -15,8 +15,8 @@ navigation_items:
     children:
       - title: "Billions to Burn"
         url: "/billions-to-burn/"
-      - title: "Stoneheart"
-        url: "/stoneheart/"
+      - title: "Dreadsong ARC"
+        url: "/dreadsong/"
   - title: "Blog"
     url: "/blog/"
   - title: "Contact"
