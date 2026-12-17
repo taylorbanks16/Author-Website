@@ -1,0 +1,8 @@
+{% comment %} Substack signup form. The address comes from "substack" in _config.yml. {% endcomment %}
+{% if site.substack %}
+<section class="substack-signup">
+  <h2>{{ include.title | default: "Join my newsletter" }}</h2>
+  <p>{{ include.text | default: "Get new posts and book news by email. It's free." }}</p>
+  <iframe src="{{ site.substack }}/embed" title="Subscribe to Taylor Banks on Substack" height="320" loading="lazy"></iframe>
+</section>
+{% endif %}

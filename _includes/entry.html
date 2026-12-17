@@ -1,0 +1,35 @@
+{% assign entry_link = post.substack_url %}
+{% unless entry_link %}{% assign entry_link = post.url | relative_url %}{% endunless %}
+{% if post.id %}
+  {% assign title = post.title | markdownify | strip_html %}
+{% else %}
+  {% assign title = post.title %}
+{% endif %}
+
+<article class="entry">
+  <header class="entry-header">
+    <h3 class="entry-title">
+      <a href="{{ entry_link }}" rel="bookmark">{{ title }}</a>
+    </h3>
+    {% if post.image.thumbnail %}
+      {% assign entry_image = post.image.thumbnail | relative_url | escape %}
+      <img class="entry-image u-photo" src="{{ entry_image }}" alt="">
+    {% endif %}
+  </header>
+  <footer class="entry-meta">
+    <ul>
+    {% if post.date %}
+      <li><span class="icon">{% include icon-calendar.svg %}</span><time class="entry-time" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></li>
+    {% endif %}
+    {% if post.read_time %}
+      <li><span class="icon">{% include icon-stopwatch.svg %}</span>{% capture read_time %}{% include read-time.html %}{% endcapture %}{{ read_time | strip }}</li>
+    {% endif %}
+    </ul>
+  </footer>
+  <div class="entry-excerpt">
+    {% if post.excerpt %}
+      {{ post.excerpt | markdownify }}
+      <p><a href="{{ entry_link }}" class="more-link">{% if post.substack_url %}Read on Substack{% else %}{{ site.data.theme.t.read_more | default: 'Read More' }}{% endif %} <span class="icon icon--arrow-right">{% include icon-arrow-right.svg %}</span></a></p>
+    {% endif %}
+  </div>
+</article>

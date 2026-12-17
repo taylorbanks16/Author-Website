@@ -38,8 +38,3 @@ Interested in reading DREADSONG before it comes out? Fill out the short form bel
 
 
 ## [Preorder Here](https://www.amazon.com/dp/B0HP84Y897)
-
-
-
-
-

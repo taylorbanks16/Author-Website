@@ -1,0 +1,24 @@
+---
+layout: default
+---
+{% comment %}
+  Posts show in full by default. Add "substack_url" to a post's front matter
+  to show only its excerpt, with a button to the full post on Substack.
+{% endcomment %}
+
+{% include page-intro.html %}
+
+<main id="main" class="page-content" aria-label="Content">
+  <div class="inner">
+    <article class="entry-wrap">
+      <div class="entry-content">
+        {% if page.substack_url %}
+          {{ page.excerpt | markdownify }}
+          <p><a class="btn" href="{{ page.substack_url }}">Read the full post on Substack</a></p>
+        {% else %}
+          {{ content }}
+        {% endif %}
+      </div>
+    </article>
+  </div>
+</main>

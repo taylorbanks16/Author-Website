@@ -60,3 +60,17 @@ button[type="submit"]:hover {
   width: 1.25em;
   height: auto;
 }
+
+/* Substack signup form */
+.substack-signup {
+  clear: both;
+  margin: 2rem 0;
+}
+.substack-signup iframe {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+}

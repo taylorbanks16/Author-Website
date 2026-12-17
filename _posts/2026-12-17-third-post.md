@@ -2,6 +2,7 @@
 layout: post
 title: "How Fantasy Novels Stalled My Deconstruction Journey"
 date: 2026-12-17 09:00:00 -0500
+excerpt: "Now, as an agnostic, I can’t help but wonder: how long did I hold on purely because fantasy novels made me *want* to believe?"
 ---
 
 It’s been a while since I’ve written anything.

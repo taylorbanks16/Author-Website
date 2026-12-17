@@ -33,12 +33,3 @@ Filled with interactive clues and puzzles, young readers will love solving this 
 [Buy it on Amazon](https://www.amazon.com/Billions-Burn-Taylor-Banks/dp/136811041X/?_encoding=UTF8&pd_rd_w=BPxX5&content-id=amzn1.sym.255b3518-6e7f-495c-8611-30a58648072e%3Aamzn1.symc.a68f4ca3-28dc-4388-a2cf-24672c480d8f&pf_rd_p=255b3518-6e7f-495c-8611-30a58648072e&pf_rd_r=1G09Z1BX3V8RTBSD8PMD&pd_rd_wg=qSplq&pd_rd_r=101676af-b6f5-40e5-9821-3a5fec3affbf&ref_=pd_hp_d_atf_ci_mcx_mr_ca_hp_atf_d)
 
 [Buy it on Penguin](https://www.penguinrandomhouse.com/books/764018/billions-to-burn-by-taylor-banks/)
-
-
-
-
-
-
-
-
-

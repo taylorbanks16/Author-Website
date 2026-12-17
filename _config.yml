@@ -54,6 +54,7 @@ plugins:
 #   - vendor/gems/
 #   - vendor/ruby/
 
+substack: "https://taylorbanks3.substack.com"
 tiktok: "https://www.tiktok.com/@taylorbanksauthor"
 instagram: "https://www.instagram.com/taylorbanksauthor"
 goodreads: "https://www.goodreads.com/user/show/188796272-taylor-banks"
