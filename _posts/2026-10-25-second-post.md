@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Why I'll Never Be Over Vampires"
+substack_url: "https://taylorbanks3.substack.com/p/why-ill-never-be-over-vampires"
 date: 2026-10-25 10:00:00 -0500
 excerpt: "As I turned the last page on what has to be my one hundredth vampire novel, I started wondering: why don’t I ever get sick of this?"
 ---

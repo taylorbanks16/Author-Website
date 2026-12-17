@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Using AI To Streamline the Research Process"
+substack_url: "https://taylorbanks3.substack.com/p/using-ai-to-streamline-the-research"
 date: 2025-04-09 10:00:00 -0500
 excerpt: "Lots of people will give you dirty looks if you say you use AI to help you write. If you’re already breaking out in hives, try to calm down. I’m NOT talking about having AI generate chapters for you or edit your drafts."
 ---

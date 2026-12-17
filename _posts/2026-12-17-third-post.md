@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How Fantasy Novels Stalled My Deconstruction Journey"
+substack_url: "https://taylorbanks3.substack.com/p/fantasy-novels-stalled-my-deconstruction"
 date: 2026-12-17 09:00:00 -0500
 excerpt: "Now, as an agnostic, I can’t help but wonder: how long did I hold on purely because fantasy novels made me *want* to believe?"
 ---
